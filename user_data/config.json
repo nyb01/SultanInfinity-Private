@@ -1,5 +1,5 @@
 {
-    "max_open_trades": 5,
+    "max_open_trades": 3,
     "stake_currency": "USDT",
     "stake_amount": "unlimited",
     "tradable_balance_ratio": 0.99,
@@ -22,12 +22,7 @@
         "key": "",
         "secret": "",
         "password": "",
-        "pair_whitelist": [
-            "BTC/USDT",
-            "ETH/USDT",
-            "SOL/USDT",
-            "AVAX/USDT"
-        ],
+        "pair_whitelist": ["BTC/USDT", "ETH/USDT", "SOL/USDT", "AVAX/USDT", "NEAR/USDT", "FET/USDT", "LINK/USDT", "DOT/USDT", "INJ/USDT"],
         "pair_blacklist": []
     },
     "pairlists": [
