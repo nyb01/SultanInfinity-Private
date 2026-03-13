@@ -22,8 +22,12 @@
         "key": "",
         "secret": "",
         "password": "",
-        "pair_whitelist": ["BTC/USDT", "ETH/USDT", "SOL/USDT", "AVAX/USDT", "NEAR/USDT", "FET/USDT", "LINK/USDT", "DOT/USDT", "INJ/USDT"],
-        "pair_blacklist": []
+        "pair_whitelist": [
+            "BTC/USDT", "ETH/USDT", "SOL/USDT", "AVAX/USDT", "NEAR/USDT",
+            "FET/USDT", "LINK/USDT", "DOT/USDT", "INJ/USDT"
+        ],
+        "pair_blacklist": [],
+        "startup_candle_count": 1000
     },
     "pairlists": [
         {
@@ -32,12 +36,12 @@
     ],
     "freqai": {
         "enabled": true,
-        "purge_old_models": true,
-        "train_period_days": 30,
+        "purge_old_models": false,
+        "train_period_days": 140,
         "backtest_period_days": 7,
         "identifier": "sultan_ai_model",
         "feature_parameters": {
-            "include_timeframes": ["5m"],
+            "include_timeframes": ["5m", "15m", "1h"],
             "include_shifted_candles": 3,
             "indicator_periods_candles": [20, 50, 100],
             "label_period_candles": 20,
