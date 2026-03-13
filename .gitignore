@@ -116,3 +116,5 @@ target/
 !config_examples/config_freqai.example.json
 
 docker-compose-*.yml
+config.json
+user_data/config.json
